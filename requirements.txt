@@ -1,0 +1,6 @@
+streamlit
+pypdf
+rank-bm25
+groq
+httpx
+python-dotenv
